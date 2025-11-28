@@ -5,7 +5,7 @@
   "scripts": {
     "shopify": "npm exec -- shopify",
     "typegen": "npm exec -- shopify app function typegen",
-    "build": "npm exec -- shopify app function build",
+    "build": "node init && npm exec -- shopify app function build",
     "preview": "npm exec -- shopify app function run",
     "test": "vitest"
   },
@@ -28,6 +28,6 @@
     "@shopify/shopify_function": "2.0.0"
   },
   "devDependencies": {
-   "vitest": "2.1.9"
+    "vitest": "2.1.9"
   }
 }
